@@ -1,0 +1,59 @@
+/* About Section */
+
+.about {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  column-gap: 140px;
+}
+.about__img {
+  flex: 0.7;
+}
+
+.about__img > img {
+  width: 100%;
+  height: auto;
+  border-radius: 5px;
+  object-fit: cover;
+}
+
+.about__content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: start;
+  row-gap: 25px;
+}
+.about__content__title {
+  font-size: 32px;
+  font-weight: 400;
+  color: rgb(48, 48, 48);
+}
+.about__content__text {
+  font-size: 17px;
+  font-weight: 400;
+  line-height: 31.62px;
+  color: rgb(104, 104, 104);
+}
+.content__list__item {
+  display: flex;
+  align-items: center;
+  column-gap: 10px;
+  padding: 12px 0;
+}
+
+.content__list__item > img {
+  height: 42px;
+  width: 42px;
+  border-width: 1px;
+  border-radius: 50%;
+  border-style: solid;
+  border-color: rgb(142, 119, 84, 0.4);
+}
+.content__list__item > span {
+  font-size: 17px;
+  font-weight: 400;
+  color: rgb(104, 104, 104);
+}
+
+/* End About Section */

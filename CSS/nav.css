@@ -1,0 +1,27 @@
+nav {
+  /* margin-top: 24px; */
+  width: 100%;
+  position: fixed;
+  background-color: white;
+  top: 0;
+  left: 0;
+  display: flex;
+  justify-content: space-around;
+  height: 65px;
+  padding: 8px;
+  z-index: 10000;
+}
+
+.nav__list {
+  display: flex;
+  list-style: none;
+  justify-content: space-between;
+  align-items: center;
+  column-gap: 28px;
+}
+.nav__list__item {
+  text-decoration: none;
+  font-size: 17px;
+  color: black;
+  letter-spacing: 2px;
+}
